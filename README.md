@@ -1,5 +1,5 @@
 <h1 align="center">Hi 👋, I'm Subash Kumar Lingden</h1>
-<h3 align="center">A passionate data Analyst</h3>
+<h3 align="center">A passionate Front End Developer</h3>
 
 
 
