@@ -4,7 +4,7 @@
 
 
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=subash7lingden&label=Profile%20views&color=0e75b6&style=flat" alt="subash7lingden" /> </p>
+<p align="left"> <img src="https://komarev.com/ghpvc/?username=subash7lingden&label=Profile%20views&color=0e75b6&style=flat" alt="subashlingden" /> </p>
 
 - 👨‍💻 All of my projects are available at [https://github.com/Subash7Lingden](https://github.com/Subash7Lingden)
 
